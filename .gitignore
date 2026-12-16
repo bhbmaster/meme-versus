@@ -1,8 +1,0 @@
-.DS_Store
-node_modules/
-dist/
-*.blend1
-*.blend
-*.blend[0-9]*
-
-__pycache__/
